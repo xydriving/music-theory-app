@@ -150,7 +150,7 @@ export const PianoLabPage: React.FC = () => {
         <DualNotation
           notes={previewNotes}
           tonicMidi={previewTonic}
-          clef={previewNotes.every((n) => n.midi < 58) ? 'bass' : 'treble'}
+          clef="grand"
           keyName={previewKeyName}
           mode={data.settings.notationMode}
           onModeChange={(m) => updateSettings({ notationMode: m })}
